@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     actor User
     participant Flutter as Flutter App (Frontend)
